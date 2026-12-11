@@ -13,6 +13,7 @@ const server = http.createServer((req, res) => {
         <html lang="es">
         <head>
             <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
             <title>Hola Mundo DevOps</title>
         </head>
         <body style="font-family: Arial; text-align: center; margin-top: 100px;">
@@ -25,7 +26,7 @@ const server = http.createServer((req, res) => {
 });
 
 if (require.main === module) {
-    server.listen(PORT, () => {
+    server.listen(PORT, "0.0.0.0", () => {
         console.log(`Servidor ejecutándose en http://localhost:${PORT}`);
     });
 }
