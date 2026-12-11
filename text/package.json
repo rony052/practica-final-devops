@@ -1,0 +1,11 @@
+
+{
+  "name": "practica-final-devops",
+  "version": "1.0.0",
+  "description": "Aplicacion Hola Mundo para practica final DevOps CI/CD",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "node --test"
+  }
+}
